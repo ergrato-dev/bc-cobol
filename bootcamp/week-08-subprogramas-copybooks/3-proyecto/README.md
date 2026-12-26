@@ -1,5 +1,11 @@
 # 3-proyecto — Semana 08: Sistema Bancario Modular
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Objetivo
 
 Construir un sistema bancario con arquitectura modular usando subprogramas (CALL) y COPYBOOKS compartidos. Cuatro módulos independientes que comparten estructuras de datos vía COPYBOOKS.

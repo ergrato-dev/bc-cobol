@@ -1,5 +1,11 @@
 # 3-proyecto — Semana 10: Consolidación Diaria de Sucursales
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Objetivo
 
 Crear un sistema batch que reciba transacciones de 3 sucursales, las ordene, las fusione por número de cuenta (MERGE), consolide montos y genere un archivo maestro actualizado.

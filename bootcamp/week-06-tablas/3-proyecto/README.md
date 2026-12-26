@@ -1,5 +1,11 @@
 # 3-proyecto — Semana 06: Tabla de Amortización
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Objetivo
 
 Crear un programa que calcule y almacene una tabla de amortización de préstamo usando OCCURS, la muestre formateada y permita consultas sobre cualquier cuota.

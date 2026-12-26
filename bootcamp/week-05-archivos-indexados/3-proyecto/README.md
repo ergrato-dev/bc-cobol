@@ -1,5 +1,11 @@
 # 3-proyecto — Semana 05: Catálogo de Productos Bancarios
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Objetivo
 
 Crear un sistema CRUD de catálogo de productos bancarios usando archivo indexado con claves primaria y alterna, ACCESS MODE DYNAMIC, y todas las operaciones: consultar, agregar, modificar, eliminar y listar.

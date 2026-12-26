@@ -1,5 +1,11 @@
 # 3-proyecto — Semana 03: Calculadora de Préstamo
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Objetivo
 
 Crear un programa COBOL que calcule y muestre el plan de pagos de un préstamo bancario usando los verbos de PROCEDURE DIVISION: MOVE, COMPUTE, EVALUATE, PERFORM VARYING.

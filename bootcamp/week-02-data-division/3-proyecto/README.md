@@ -1,5 +1,11 @@
 # 3-proyecto — Semana 02: Ficha de Empleado
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Objetivo
 
 Diseñar un sistema de ficha de empleado que demuestre dominio de DATA DIVISION: PICTURE, USAGE, VALUE, niveles jerárquicos, 88-level y campos de edición.

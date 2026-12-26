@@ -1,5 +1,11 @@
 # 3-proyecto — Semana 09: Estado de Cuenta Bancario
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Objetivo
 
 Crear un programa que lea un archivo de movimientos, los agrupe por cuenta, calcule saldos y genere un estado de cuenta profesional con encabezado, detalle por tipo (cargos/abonos) y resumen final.
